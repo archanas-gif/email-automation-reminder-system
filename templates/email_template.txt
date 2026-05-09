@@ -1,0 +1,18 @@
+Hello {name},
+
+This is an automated reminder from the Email Automation & Reminder System.
+
+Reminder Details:
+---------------------------------
+{reminder}
+
+Scheduled Date:
+{date}
+
+Department:
+{department}
+
+Please make sure to complete the required action on time.
+
+Thank you,
+Automation Team

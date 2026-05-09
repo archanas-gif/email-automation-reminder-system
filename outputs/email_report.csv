@@ -1,0 +1,6 @@
+name,email,subject,status,timestamp
+John Doe,john@example.com,Interview Reminder,SUCCESS,2026-05-08 23:30:25.832809
+Alice Smith,alice@example.com,Sales Meeting Reminder,SUCCESS,2026-05-08 23:30:25.836286
+Michael Lee,michael@example.com,Operations Alert,SUCCESS,2026-05-08 23:30:25.838701
+Sophia Brown,sophia@example.com,Training Session Reminder,SUCCESS,2026-05-08 23:30:25.840796
+David Wilson,david@example.com,Admin Meeting Reminder,SUCCESS,2026-05-08 23:30:25.842790

@@ -1,0 +1,6 @@
+email,subject,message,date
+john@example.com,Interview Reminder,Your interview is scheduled at 10 AM,2026-05-10
+alice@example.com,Sales Meeting Reminder,Sales meeting at 3 PM today,2026-05-10
+michael@example.com,Operations Alert,System maintenance tonight at 11 PM,2026-05-11
+sophia@example.com,Training Session Reminder,Python training starts tomorrow,2026-05-11
+david@example.com,Admin Meeting Reminder,Monthly admin review meeting tomorrow,2026-05-12
